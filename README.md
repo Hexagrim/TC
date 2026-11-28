@@ -8,6 +8,8 @@ It's a game about escaping a house while being hunted by a scary monster.
 
 The player gets **1 life** to find, explore and solve all the puzzles to escape the house before the monster eats them and their speaker.
 
+----
+
 ## MINIMUM REQUIREMENTS
 
 A web browser preferably chromium based
