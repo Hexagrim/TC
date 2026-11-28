@@ -11,7 +11,6 @@ The player gets **1 life** to find, explore and solve all the puzzles to escape 
 ----
 
 ## MINIMUM REQUIREMENTS
-
 A web browser preferably chromium based
 Intel UHD 620 gpu 
 Intel 8350u CPU
