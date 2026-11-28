@@ -8,16 +8,15 @@ It's a game about escaping a house while being hunted by a scary monster.
 
 The player gets **1 life** to find, explore and solve all the puzzles to escape the house before the monster eats them and their speaker.
 
----
 
 ## Minimum Requirements
--A web browser preferably chromium based
+A web browser preferably chromium based
 
--Intel UHD 620 gpu 
+Intel UHD 620 gpu 
 
--Intel 8350u CPU
+Intel 8350u CPU
 
--4GB ram
+4GB ram
 
 ## Controls
 
